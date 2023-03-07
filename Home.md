@@ -18,7 +18,9 @@ esc + :wq  save and quit
 "db_type":  "mariadb",
 "developer_mode": 1
 ```
-
+```
+bench clear-cache
+```
 In browser, you can check developer mode by console 
 
 ![console](https://github.com/songwutk/docker-frappe14nginx/blob/main/doc/dev_console.jpg?raw=true)
