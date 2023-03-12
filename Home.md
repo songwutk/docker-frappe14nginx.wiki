@@ -2,19 +2,18 @@
 
 ```
 sudo docker exec -it fbackend /bin/bash  
-vim  sites/frontend/site_config.json
-```
-
-add "developer_mode":1  
-
-[ **basic vim command**  ]
-
-a : enter edit mode  
-esc + :wq  save and quit
+bench set-config developer_mode 1
 
 ```
-"db_name": "_random234fdsf",
-"db_password": "Q343Ransom",
+
+Verify config is set
+
+```
+cat sites/frontend/site_config.json
+```
+
+```
+...  
 "db_type":  "mariadb",
 "developer_mode": 1
 ```
