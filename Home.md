@@ -31,6 +31,7 @@ Click build icon
 If you want to create new app use bench command
 ```
 bench new-app thos
+bench --site frontend install-app thos
 ```
 Now you can create module and select your new app  
 ![new-app](https://github.com/songwutk/docker-frappe14nginx/blob/main/doc/new-app.jpg?raw=true)
