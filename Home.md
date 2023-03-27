@@ -3,6 +3,8 @@
 ```
 sudo docker exec -it fbackend /bin/bash  
 bench set-config developer_mode 1
+bench clear-cache
+bench setup requirements --dev
 
 ```
 
